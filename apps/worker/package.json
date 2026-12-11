@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && tsx watch src/index.ts",
-    "start": "node init && tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
     "check": "tsx src/scripts/check-providers.ts",
     "render:selftest": "tsx src/scripts/render-selftest.ts",
